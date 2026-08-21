@@ -37,3 +37,5 @@
         <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
     </a>
 </p>
+
+Not made with AI.
