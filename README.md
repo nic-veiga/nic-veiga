@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hello, I'm Nicolas! 👋
 
-<!--
-**nic-veiga/nic-veiga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 👨‍💻 Fullstack Developer
+- 🎓 Student of Computer Science
+- 🌱 Always learning something new
+- 📫 How find me: see the links below
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Skills](https://skillicons.dev/icons?i=js,html,css,react,tailwind)
+![Skills](https://skillicons.dev/icons?i=php,c,cpp,java,nodejs,next)
+![Skills](https://skillicons.dev/icons?i=mysql,postgres)
+
+Others
+
+![Skills](https://skillicons.dev/icons?i=docker,figma,git)
+
+## 🤓 Learning
+
+![Skills](https://skillicons.dev/icons?i=postgres,react,java,nodejs,next)
+
+## 📫 Contact me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nicolas-oliveira-veiga-36a6a22ba)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nicolasveiga24@gmail.com)
